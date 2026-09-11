@@ -34,12 +34,6 @@
 | 30 |  [Conclusions](./30_Day_Conclusions/30_conclusions.md)|
 
 
-<small>🧡🧡🧡 HAPPY CODING 🧡🧡🧡</small>
-
----
-<div>
-<h2>💖 Sponsors</h2>
-
 Your company Logo will be displayed here
 
 </div>
